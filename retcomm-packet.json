@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "clock-tower-ii-the-struggle-within-psx",
+  "name": "Clock Tower II - The Struggle Within",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "clock-tower-ii-the-struggle-within-recomp",
+  "rom_identity": {
+    "crc32": [
+      "46a5e547"
+    ],
+    "md5": [
+      "8d50a909b995d23d4d3087a66ee9af57"
+    ],
+    "sha1": [
+      "a3f9742d9d94ae8e88ade8a4aa9b80939dd5aa9a"
+    ],
+    "disc_serials": [
+      "SLUS-00695"
+    ],
+    "sizes": [
+      428922480
+    ],
+    "filenames": [
+      "Clock Tower II - The Struggle Within (USA).cue",
+      "Clock Tower II - The Struggle Within (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "06459f9300b341e0851bdf8c09224ef7b22138cf8591ad19276f39000d40e154"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/clock-tower-ii-the-struggle-within-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "clock-tower-ii-the-struggle-within-*-windows-x64.zip",
+      "linux-x64": "clock-tower-ii-the-struggle-within-*-linux-x64.zip",
+      "macos-arm64": "clock-tower-ii-the-struggle-within-*-macos-arm64.zip",
+      "macos-x64": "clock-tower-ii-the-struggle-within-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "clock_tower_ii_the_struggle_within.exe",
+    "linux": "clock_tower_ii_the_struggle_within",
+    "macos": "clock_tower_ii_the_struggle_within"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/clock-tower-ii-the-struggle-within-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
